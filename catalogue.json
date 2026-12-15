@@ -58,10 +58,14 @@
 "kind": "bipede"
 },
 "axolotine": {
-"kind": "quadrupede"
+"kind": "quadrupede",
+"rig": true,
+"v": 2
 },
 "bastelephant": {
-"kind": "quadrupede"
+"kind": "quadrupede",
+"rig": true,
+"v": 2
 },
 "batterax": {
 "kind": "bipede"
@@ -79,7 +83,9 @@
 "kind": "sauteur"
 },
 "bouleclair": {
-"kind": "quadrupede"
+"kind": "quadrupede",
+"rig": true,
+"v": 2
 },
 "boulonnet": {
 "kind": "sauteur"
@@ -100,7 +106,9 @@
 "kind": "pattes"
 },
 "briochat": {
-"kind": "quadrupede"
+"kind": "quadrupede",
+"rig": true,
+"v": 2
 },
 "briotigre": {
 "kind": "quadrupede"
@@ -145,7 +153,9 @@
 "kind": "sauteur"
 },
 "citadeon": {
-"kind": "quadrupede"
+"kind": "quadrupede",
+"rig": true,
+"v": 2
 },
 "citadortue": {
 "kind": "quadrupede"
@@ -190,13 +200,17 @@
 "kind": "oiseau"
 },
 "eclipsaure": {
-"kind": "quadrupede"
+"kind": "quadrupede",
+"rig": true,
+"v": 2
 },
 "eclipsin": {
 "kind": "quadrupede"
 },
 "ecorroi": {
-"kind": "quadrupede"
+"kind": "quadrupede",
+"rig": true,
+"v": 2
 },
 "ecranor": {
 "kind": "bipede"
@@ -241,19 +255,25 @@
 "kind": "flotteur"
 },
 "fougerax": {
-"kind": "quadrupede"
+"kind": "quadrupede",
+"rig": true,
+"v": 2
 },
 "fournichon": {
 "kind": "quadrupede"
 },
 "fournidrak": {
-"kind": "quadrupede"
+"kind": "quadrupede",
+"rig": true,
+"v": 2
 },
 "fulgurin": {
 "kind": "quadrupede"
 },
 "fusibull": {
-"kind": "quadrupede"
+"kind": "quadrupede",
+"rig": true,
+"v": 2
 },
 "galetin": {
 "kind": "sauteur"
@@ -268,7 +288,9 @@
 "kind": "oiseau"
 },
 "gargouillot": {
-"kind": "quadrupede"
+"kind": "quadrupede",
+"rig": true,
+"v": 2
 },
 "geodine": {
 "kind": "sauteur"
@@ -277,7 +299,9 @@
 "kind": "flotteur"
 },
 "girue": {
-"kind": "quadrupede"
+"kind": "quadrupede",
+"rig": true,
+"v": 2
 },
 "glandou": {
 "kind": "sauteur"
@@ -301,7 +325,9 @@
 "kind": "bipede"
 },
 "hermisacre": {
-"kind": "quadrupede"
+"kind": "quadrupede",
+"rig": true,
+"v": 2
 },
 "hippocalin": {
 "kind": "flotteur"
@@ -328,7 +354,9 @@
 "kind": "sauteur"
 },
 "locomammouth": {
-"kind": "quadrupede"
+"kind": "quadrupede",
+"rig": true,
+"v": 2
 },
 "loupiot": {
 "kind": "sauteur"
@@ -346,7 +374,9 @@
 "kind": "quadrupede"
 },
 "magnetaure": {
-"kind": "quadrupede"
+"kind": "quadrupede",
+"rig": true,
+"v": 2
 },
 "mandraroi": {
 "kind": "bipede"
@@ -367,7 +397,9 @@
 "kind": "quadrupede"
 },
 "marbrelion": {
-"kind": "quadrupede"
+"kind": "quadrupede",
+"rig": true,
+"v": 2
 },
 "marmitank": {
 "kind": "bipede"
@@ -385,7 +417,9 @@
 "kind": "flotteur"
 },
 "memorion": {
-"kind": "quadrupede"
+"kind": "quadrupede",
+"rig": true,
+"v": 2
 },
 "menhirou": {
 "kind": "sauteur"
@@ -424,7 +458,9 @@
 "kind": "oiseau"
 },
 "neonyx": {
-"kind": "quadrupede"
+"kind": "quadrupede",
+"rig": true,
+"v": 2
 },
 "nocturion": {
 "kind": "flotteur"
@@ -469,7 +505,9 @@
 "kind": "sauteur"
 },
 "pavesaure": {
-"kind": "quadrupede"
+"kind": "quadrupede",
+"rig": true,
+"v": 2
 },
 "phalenor": {
 "kind": "oiseau"
@@ -532,7 +570,9 @@
 "kind": "bipede"
 },
 "rhinamethyste": {
-"kind": "quadrupede"
+"kind": "quadrupede",
+"rig": true,
+"v": 2
 },
 "rocabri": {
 "kind": "quadrupede"
@@ -553,7 +593,9 @@
 "kind": "flotteur"
 },
 "salamandor": {
-"kind": "quadrupede"
+"kind": "quadrupede",
+"rig": true,
+"v": 2
 },
 "scaphandor": {
 "kind": "bipede"
@@ -580,7 +622,9 @@
 "kind": "sauteur"
 },
 "tatoublinde": {
-"kind": "quadrupede"
+"kind": "quadrupede",
+"rig": true,
+"v": 2
 },
 "taupierre": {
 "kind": "sauteur"
@@ -613,7 +657,9 @@
 "kind": "oiseau"
 },
 "volcandre": {
-"kind": "quadrupede"
+"kind": "quadrupede",
+"rig": true,
+"v": 2
 },
 "voltareon": {
 "kind": "quadrupede"
