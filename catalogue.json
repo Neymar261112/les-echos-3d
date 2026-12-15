@@ -1,0 +1,625 @@
+{
+"version": 1,
+"echos": {
+"ecorcerf": {
+"kind": "quadrupede",
+"rig": true,
+"run": "anims/ecorcerf-course.json"
+},
+"pigeonrouille": {
+"kind": "oiseau",
+"opts": {
+"key": true
+}
+},
+"baleinette": {
+"kind": "nageur",
+"opts": {
+"spout": true
+}
+},
+"aigrelame": {
+"kind": "bipede"
+},
+"aimantin": {
+"kind": "sauteur"
+},
+"amanitor": {
+"kind": "bipede"
+},
+"ammonarque": {
+"kind": "pattes"
+},
+"ammonix": {
+"kind": "pattes"
+},
+"ampoulain": {
+"kind": "flotteur"
+},
+"ampoulin": {
+"kind": "bipede"
+},
+"anguitension": {
+"kind": "serpent"
+},
+"araignuit": {
+"kind": "pattes"
+},
+"astroloupe": {
+"kind": "sauteur"
+},
+"astrorouage": {
+"kind": "oiseau"
+},
+"averseur": {
+"kind": "flotteur"
+},
+"axolosse": {
+"kind": "bipede"
+},
+"axolotine": {
+"kind": "quadrupede"
+},
+"bastelephant": {
+"kind": "quadrupede"
+},
+"batterax": {
+"kind": "bipede"
+},
+"beliereve": {
+"kind": "flotteur"
+},
+"bibliodrake": {
+"kind": "oiseau"
+},
+"bocalou": {
+"kind": "sauteur"
+},
+"bouillotte": {
+"kind": "sauteur"
+},
+"bouleclair": {
+"kind": "quadrupede"
+},
+"boulonnet": {
+"kind": "sauteur"
+},
+"bouquetroc": {
+"kind": "pattes"
+},
+"bouquinou": {
+"kind": "oiseau"
+},
+"bourgeonbot": {
+"kind": "sauteur"
+},
+"braisalis": {
+"kind": "sauteur"
+},
+"brindillon": {
+"kind": "pattes"
+},
+"briochat": {
+"kind": "quadrupede"
+},
+"briotigre": {
+"kind": "quadrupede"
+},
+"brumouton": {
+"kind": "flotteur"
+},
+"cablou": {
+"kind": "serpent"
+},
+"candelastre": {
+"kind": "bipede"
+},
+"caramelix": {
+"kind": "oiseau"
+},
+"carillette": {
+"kind": "sauteur"
+},
+"carillombre": {
+"kind": "flotteur"
+},
+"cetoile": {
+"kind": "nageur",
+"opts": {
+"spout": true
+}
+},
+"champinou": {
+"kind": "bipede"
+},
+"chauvolt": {
+"kind": "flotteur"
+},
+"chenegarde": {
+"kind": "bipede"
+},
+"chronocrab": {
+"kind": "pattes"
+},
+"cirelle": {
+"kind": "sauteur"
+},
+"citadeon": {
+"kind": "quadrupede"
+},
+"citadortue": {
+"kind": "quadrupede"
+},
+"clerouille": {
+"kind": "sauteur"
+},
+"concheros": {
+"kind": "pattes"
+},
+"coquillon": {
+"kind": "pattes"
+},
+"corbrume": {
+"kind": "oiseau"
+},
+"corvespectre": {
+"kind": "oiseau"
+},
+"crapotrefle": {
+"kind": "bipede"
+},
+"craquette": {
+"kind": "bipede"
+},
+"cuivrelle": {
+"kind": "oiseau"
+},
+"cygnaurore": {
+"kind": "oiseau"
+},
+"cygnelle": {
+"kind": "flotteur"
+},
+"detentor": {
+"kind": "bipede"
+},
+"dolmenor": {
+"kind": "bipede"
+},
+"eclairpie": {
+"kind": "oiseau"
+},
+"eclipsaure": {
+"kind": "quadrupede"
+},
+"eclipsin": {
+"kind": "quadrupede"
+},
+"ecorroi": {
+"kind": "quadrupede"
+},
+"ecranor": {
+"kind": "bipede"
+},
+"ecrouxor": {
+"kind": "bipede"
+},
+"ecurafale": {
+"kind": "oiseau"
+},
+"ecurelec": {
+"kind": "bipede"
+},
+"encredor": {
+"kind": "bipede"
+},
+"encrelot": {
+"kind": "sauteur"
+},
+"epicelin": {
+"kind": "quadrupede"
+},
+"faucendre": {
+"kind": "oiseau"
+},
+"flambogard": {
+"kind": "bipede"
+},
+"flammeclipse": {
+"kind": "flotteur"
+},
+"fleuvaion": {
+"kind": "serpent"
+},
+"florivre": {
+"kind": "serpent"
+},
+"follarque": {
+"kind": "flotteur"
+},
+"follin": {
+"kind": "flotteur"
+},
+"fougerax": {
+"kind": "quadrupede"
+},
+"fournichon": {
+"kind": "quadrupede"
+},
+"fournidrak": {
+"kind": "quadrupede"
+},
+"fulgurin": {
+"kind": "quadrupede"
+},
+"fusibull": {
+"kind": "quadrupede"
+},
+"galetin": {
+"kind": "sauteur"
+},
+"galetroc": {
+"kind": "bipede"
+},
+"galionaute": {
+"kind": "sauteur"
+},
+"gargolosse": {
+"kind": "oiseau"
+},
+"gargouillot": {
+"kind": "quadrupede"
+},
+"geodine": {
+"kind": "sauteur"
+},
+"germelle": {
+"kind": "flotteur"
+},
+"girue": {
+"kind": "quadrupede"
+},
+"glandou": {
+"kind": "sauteur"
+},
+"glitchimere": {
+"kind": "quadrupede"
+},
+"gouttin": {
+"kind": "sauteur"
+},
+"grillou": {
+"kind": "bipede"
+},
+"grutitan": {
+"kind": "quadrupede"
+},
+"helicuivre": {
+"kind": "oiseau"
+},
+"hermiluce": {
+"kind": "bipede"
+},
+"hermisacre": {
+"kind": "quadrupede"
+},
+"hippocalin": {
+"kind": "flotteur"
+},
+"hippocavalier": {
+"kind": "flotteur"
+},
+"koimare": {
+"kind": "nageur"
+},
+"koisphere": {
+"kind": "flotteur"
+},
+"lianogor": {
+"kind": "bipede"
+},
+"lianoucha": {
+"kind": "flotteur"
+},
+"lievrepice": {
+"kind": "bipede"
+},
+"lisourson": {
+"kind": "sauteur"
+},
+"locomammouth": {
+"kind": "quadrupede"
+},
+"loupiot": {
+"kind": "sauteur"
+},
+"louvenuit": {
+"kind": "sauteur"
+},
+"luciolance": {
+"kind": "oiseau"
+},
+"lucioline": {
+"kind": "oiseau"
+},
+"lunaloup": {
+"kind": "quadrupede"
+},
+"magnetaure": {
+"kind": "quadrupede"
+},
+"mandraroi": {
+"kind": "bipede"
+},
+"mandrelune": {
+"kind": "bipede"
+},
+"mantabrume": {
+"kind": "flotteur"
+},
+"mantanocturne": {
+"kind": "oiseau"
+},
+"mantibois": {
+"kind": "pattes"
+},
+"marbrelin": {
+"kind": "quadrupede"
+},
+"marbrelion": {
+"kind": "quadrupede"
+},
+"marmitank": {
+"kind": "bipede"
+},
+"masquelin": {
+"kind": "flotteur"
+},
+"masqueraude": {
+"kind": "flotteur"
+},
+"medureine": {
+"kind": "flotteur"
+},
+"meduselle": {
+"kind": "flotteur"
+},
+"memorion": {
+"kind": "quadrupede"
+},
+"menhirou": {
+"kind": "sauteur"
+},
+"monolythe": {
+"kind": "flotteur"
+},
+"mosaicobra": {
+"kind": "serpent"
+},
+"mosaisse": {
+"kind": "serpent"
+},
+"moussarmure": {
+"kind": "bipede"
+},
+"mousseline": {
+"kind": "serpent"
+},
+"mutinelle": {
+"kind": "flotteur"
+},
+"narvaleon": {
+"kind": "nageur"
+},
+"narvaline": {
+"kind": "nageur",
+"opts": {
+"spout": true
+}
+},
+"nascecho": {
+"kind": "flotteur"
+},
+"neantacite": {
+"kind": "oiseau"
+},
+"neonyx": {
+"kind": "quadrupede"
+},
+"nocturion": {
+"kind": "flotteur"
+},
+"noctuvolt": {
+"kind": "oiseau"
+},
+"orchestrion": {
+"kind": "bipede"
+},
+"originel": {
+"kind": "oiseau"
+},
+"orreon": {
+"kind": "oiseau"
+},
+"ossarex": {
+"kind": "bipede"
+},
+"ossillon": {
+"kind": "bipede"
+},
+"ourscribe": {
+"kind": "bipede"
+},
+"palettor": {
+"kind": "bipede"
+},
+"paonlume": {
+"kind": "oiseau"
+},
+"paonsoleil": {
+"kind": "oiseau"
+},
+"papillot": {
+"kind": "sauteur"
+},
+"passebrume": {
+"kind": "flotteur"
+},
+"pavenou": {
+"kind": "sauteur"
+},
+"pavesaure": {
+"kind": "quadrupede"
+},
+"phalenor": {
+"kind": "oiseau"
+},
+"phalenuit": {
+"kind": "oiseau"
+},
+"phenixucre": {
+"kind": "oiseau"
+},
+"pigeonacier": {
+"kind": "oiseau"
+},
+"pilou": {
+"kind": "sauteur"
+},
+"pimentor": {
+"kind": "bipede"
+},
+"pimentou": {
+"kind": "sauteur"
+},
+"pinceaulin": {
+"kind": "bipede"
+},
+"pissenvol": {
+"kind": "flotteur"
+},
+"pixelou": {
+"kind": "sauteur"
+},
+"plongelance": {
+"kind": "oiseau"
+},
+"plongeline": {
+"kind": "oiseau"
+},
+"popcanon": {
+"kind": "bipede"
+},
+"popcornet": {
+"kind": "sauteur"
+},
+"prismarque": {
+"kind": "flotteur"
+},
+"prismou": {
+"kind": "flotteur"
+},
+"remontine": {
+"kind": "sauteur"
+},
+"remontor": {
+"kind": "bipede"
+},
+"ressortin": {
+"kind": "sauteur"
+},
+"reverbor": {
+"kind": "bipede"
+},
+"rhinamethyste": {
+"kind": "quadrupede"
+},
+"rocabri": {
+"kind": "quadrupede"
+},
+"roclephon": {
+"kind": "sauteur"
+},
+"rosaile": {
+"kind": "oiseau"
+},
+"rosepine": {
+"kind": "oiseau"
+},
+"rougebraise": {
+"kind": "oiseau"
+},
+"runelith": {
+"kind": "flotteur"
+},
+"salamandor": {
+"kind": "quadrupede"
+},
+"scaphandor": {
+"kind": "bipede"
+},
+"serrogolem": {
+"kind": "bipede"
+},
+"serrurgarde": {
+"kind": "bipede"
+},
+"silencaile": {
+"kind": "oiseau"
+},
+"solcygne": {
+"kind": "oiseau"
+},
+"spherouage": {
+"kind": "flotteur"
+},
+"sylverain": {
+"kind": "serpent"
+},
+"tatouacier": {
+"kind": "sauteur"
+},
+"tatoublinde": {
+"kind": "quadrupede"
+},
+"taupierre": {
+"kind": "sauteur"
+},
+"taupolithe": {
+"kind": "bipede"
+},
+"telecran": {
+"kind": "sauteur"
+},
+"tisselune": {
+"kind": "pattes"
+},
+"toastron": {
+"kind": "bipede"
+},
+"tonnerpie": {
+"kind": "oiseau"
+},
+"torrenloutre": {
+"kind": "bipede"
+},
+"treflop": {
+"kind": "sauteur"
+},
+"veilleuse": {
+"kind": "flotteur"
+},
+"vitrailduc": {
+"kind": "oiseau"
+},
+"volcandre": {
+"kind": "quadrupede"
+},
+"voltareon": {
+"kind": "quadrupede"
+},
+"wagonnou": {
+"kind": "sauteur"
+}
+}
+}
